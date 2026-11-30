@@ -4,15 +4,15 @@ I'm a Computer Science graduate and CompTIA Security+ certified professional int
 
 ## 🎓 About Me
 
-🎓 B.S. in Computer Science, Metropolitan State University
+- 🎓 B.S. in Computer Science, Metropolitan State University
 
-🔐 CompTIA Security+ Certified (SY0-701)
+- 🔐 CompTIA Security+ Certified (SY0-701)
 
-💻 Building projects with React, Next.js, JavaScript, Python, and Django
+- 💻 Building projects with React, Next.js, JavaScript, Python, and Django
 
-🌱 Currently improving my backend development skills, learning AWS, and practicing Data Structures & Algorithms
+- 🌱 Currently improving my backend development skills, learning AWS, and practicing Data Structures & Algorithms
 
-🔍 Interested in software development, full-stack applications, cybersecurity, and problem-solving
+- 🔍 Interested in software development, full-stack applications, cybersecurity, and problem-solving
 
 ## 🏆 Certifications
 
