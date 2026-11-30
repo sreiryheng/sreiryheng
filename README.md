@@ -1,13 +1,30 @@
 # Hi there, I'm Terry 👋🏽
 
-I'm a recent **Computer Science graduate** passionate about building modern web applications and creating practical solutions through software.
+I'm a Computer Science graduate and CompTIA Security+ certified professional interested in building modern applications, developing practical software solutions, and understanding how to make technology more secure.
 
-## 🚀 About Me
+🎓 About Me
 
-- 🎓 B.S. in Computer Science Graduate
-- 💻 Building projects with React, Next.js, JavaScript, Python, and Django
-- 🌱 Currently learning Data Structures & Algorithms, AWS, and improving my backend skills
-- 🔍 Interested in frontend development, full-stack applications, and clean user experiences
+🎓 B.S. in Computer Science, Metropolitan State University
+
+🔐 CompTIA Security+ Certified (SY0-701)
+
+💻 Building projects with React, Next.js, JavaScript, Python, and Django
+
+🌱 Currently improving my backend development skills, learning AWS, and practicing Data Structures & Algorithms
+
+🔍 Interested in software development, full-stack applications, cybersecurity, and problem-solving
+
+🏆 Certifications
+
+CompTIA Security+
+
+Issued: November 2, 2026
+
+Expires: November 2, 2029
+
+Issued by: CompTIA
+
+View my certification on Credly
 
 ## 🛠️ Tech Stack
 
@@ -41,10 +58,17 @@ I'm a recent **Computer Science graduate** passionate about building modern web 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 
+### Cybersecurity
+- Network Security
+- Access Control
+- Cryptography
+- Threat Detection
+- Malware Identification
+- Security Awareness
+- 
 ### Tools
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
 - VS Code
 - PyCharm
@@ -52,21 +76,12 @@ I'm a recent **Computer Science graduate** passionate about building modern web 
 - Figma
 - Linux
 
-## 📌 Featured Projects
-
-### 📝 Notes App
-A full-stack notes application built with **React and Django**.
-
-Features:
-- User authentication
-- Creating and managing notes
-- Database storage
-
 ### 💡 More projects coming soon...
 
 ## 📈 Currently Working On
 
 - ☁️ Learning AWS and cloud deployment
-- 🐍 Improving Python skills
+- 🐍 Improving Python and backend development skills
 - 🧠 Practicing Data Structures & Algorithms
 - 🚀 Building more full-stack applications
+- 🔐 Expanding my cybersecurity knowledge
