@@ -24,7 +24,8 @@ Expires: November 2, 2029
 
 Issued by: CompTIA
 
-View my certification on Credly
+[View my certification on Credly
+](https://www.credly.com/users/sreiry-heng)
 
 ## 🛠️ Tech Stack
 
