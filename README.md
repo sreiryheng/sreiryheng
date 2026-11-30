@@ -2,7 +2,7 @@
 
 I'm a Computer Science graduate and CompTIA Security+ certified professional interested in building modern applications, developing practical software solutions, and understanding how to make technology more secure.
 
-##🎓 About Me
+## 🎓 About Me
 
 🎓 B.S. in Computer Science, Metropolitan State University
 
@@ -14,7 +14,7 @@ I'm a Computer Science graduate and CompTIA Security+ certified professional int
 
 🔍 Interested in software development, full-stack applications, cybersecurity, and problem-solving
 
-##🏆 Certifications
+## 🏆 Certifications
 
 CompTIA Security+
 
